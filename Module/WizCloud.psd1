@@ -8,7 +8,7 @@
     Description          = 'WizCloud is a PowerShell module that provides a set of cmdlets for managing and interacting with Wiz.io service'
     FunctionsToExport    = @()
     GUID                 = 'c6d394bc-7494-4619-b006-a073a6e76598'
-    ModuleVersion        = '1.0.0'
+    ModuleVersion        = '1.0.1'
     PowerShellVersion    = '5.1'
     PrivateData          = @{
         PSData = @{

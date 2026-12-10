@@ -8,7 +8,7 @@
         <LangVersion>latest</LangVersion>
         <PackageId>WizCloud</PackageId>
         <Title>WizCloud</Title>
-        <VersionPrefix>1.0.0</VersionPrefix>
+        <VersionPrefix>1.0.1</VersionPrefix>
         <Authors>Przemyslaw Klys</Authors>
         <Company>Evotec</Company>
         <Product>WizCloud</Product>

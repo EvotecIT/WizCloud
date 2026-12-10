@@ -1,7 +1,7 @@
 ﻿Build-Module -ModuleName 'WizCloud' {
     # Usual defaults as per standard module
     $Manifest = [ordered] @{
-        ModuleVersion        = '1.0.0'
+        ModuleVersion        = '1.0.1'
         CompatiblePSEditions = @('Desktop', 'Core')
         GUID                 = 'c6d394bc-7494-4619-b006-a073a6e76598'
         Author               = 'Przemyslaw Klys'
