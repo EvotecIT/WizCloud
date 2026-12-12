@@ -30,11 +30,13 @@ WizCloud is available as NuGet from the NuGet Gallery and as PowerShell module f
 
 ## What it's all about
 
-**WizCloud** is an async C# library and PowerShell module for interacting with the Wiz.io GraphQL API. It provides a simple way to query cloud security data including users, projects, cloud accounts, and more. It supports multiple regions and provides both typed and raw data access. It's available for .NET 8, .NET Standard 2.0, and .NET 4.7.2.
+**WizCloud** is an async C# library and PowerShell module for interacting with the Wiz.io GraphQL API. It provides a simple way to query cloud security data including users, projects, cloud accounts, and more. It supports multiple regions and provides both typed and raw data access. It's available for .NET 10, .NET Standard 2.0, and .NET 4.7.2.
 
 ## 🚀 Quick Start
 
 ### PowerShell
+
+Use Windows PowerShell 5.1 or PowerShell 7.6 and later.
 ```powershell
 # Install the module
 Install-Module -Name WizCloud
