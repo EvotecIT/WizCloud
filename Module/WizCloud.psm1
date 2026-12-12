@@ -10,7 +10,7 @@ $AssemblyFolders = Get-ChildItem -Path $PSScriptRoot\bin\Debug\net472 -File -Err
 # to speed up development adding direct path to binaries, instead of the the Lib folder
 $Development = $true
 $DevelopmentPath = "$PSScriptRoot\..\WizCloud.PowerShell\bin\Debug"
-$DevelopmentFolderCore = "net8.0"
+$DevelopmentFolderCore = "net10.0"
 $DevelopmentFolderDefault = "net472"
 $BinaryModules = @(
     "WizCloud.PowerShell.dll"
